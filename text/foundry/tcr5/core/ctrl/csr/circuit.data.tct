@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 6463565006814648452
-gate 55765
-delay 283
+gate 54414
+delay 287
 menu-visible true
 clock-speed 10000000000000
 description ""
@@ -399,9 +399,9 @@ component
   pos -12 -67
   rotation 0
   permanent-id 8564975439134860692
-  label "misa"
-  custom-string "0x8000000000141101"
-  settings 9223372036856090881
+  label "misa RV64IMACSU"
+  custom-string "0x8000000000141105"
+  settings 9223372036856090885
   buffer-size 0
   ui-order 0
   word-size 64

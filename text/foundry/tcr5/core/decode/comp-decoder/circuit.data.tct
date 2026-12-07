@@ -1,0 +1,499 @@
+tc-text 1
+save-version 16
+custom-id 2078862977365098211
+gate 26738819
+delay 15
+menu-visible true
+clock-speed 10000
+description ""
+design
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000033333300000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+end
+components
+component
+  kind cc-output
+  pos 36 44
+  rotation 0
+  permanent-id 4131625416477988259
+  label "Is Compression"
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -2
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -22 26
+  rotation 0
+  permanent-id 6834439254906753778
+  label ""
+  custom-string "-3"
+  settings 18446744073709551613
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-bit
+  pos -6 50
+  rotation 0
+  permanent-id 435423123524341886
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -23 49
+  rotation 0
+  permanent-id 1080915303246959057
+  label ""
+  custom-string "1"
+  settings 1
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-4
+  pos 21 26
+  rotation 0
+  permanent-id 398279463485490189
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 8
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-input
+  pos -28 52
+  rotation 0
+  permanent-id 4600872676461419005
+  label "Instruction"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -2
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind load-port
+  pos 0 26
+  rotation 0
+  permanent-id 8110012610434155521
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 27 52
+  rotation 0
+  permanent-id 5457328057616652394
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -23 51
+  rotation 0
+  permanent-id 2168788334641403456
+  label ""
+  custom-string "0"
+  settings 0
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-2
+  pos 19 25
+  rotation 0
+  permanent-id 9064204236036008877
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-8
+  pos 24 28
+  rotation 0
+  permanent-id 7324782760716577512
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-output
+  pos 36 52
+  rotation 0
+  permanent-id 2696178411915502803
+  label "Full Instruction"
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -4
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind and-bit
+  pos -19 50
+  rotation 0
+  permanent-id 5799279652839962334
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-output
+  pos 36 60
+  rotation 0
+  permanent-id 8636315368510011927
+  label "Illegal"
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -6
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind ram
+  pos 0 35
+  rotation 0
+  permanent-id 5282089546346344277
+  label ""
+  custom-string ""
+  settings 0 0 0
+  buffer-size 524288
+  ui-order 0
+  word-size 8
+  immutable false
+  cost min-gate
+  little-endian true
+  init file
+end
+wires
+wire
+  color 5
+  comment ""
+  path 43 54 NW2
+end
+wire
+  color 0
+  comment ""
+  path -25 51 N2
+end
+wire
+  color 0
+  comment "Is NOT Compression"
+  path -7 50 W10
+end
+wire
+  color 0
+  comment ""
+  path -25 51 S1
+end
+wire
+  color 1
+  comment "Always 32b full inst"
+  path 19 59 W26
+end
+wire
+  color 0
+  comment ""
+  path -25 49 N23
+end
+wire
+  color 0
+  comment ""
+  path 7 44 E19
+end
+wire
+  color 0
+  comment ""
+  path -20 51 W1
+end
+wire
+  color 0
+  comment ""
+  path 20 26 N1
+end
+wire
+  color 0
+  comment ""
+  path -15 25 W1
+end
+wire
+  color 0
+  comment ""
+  path -15 26 W5
+end
+wire
+  color 7
+  comment "Illegal"
+  path 30 25 W5
+end
+wire
+  color 0
+  comment ""
+  path 25 23 S1
+end
+wire
+  color 1
+  comment "By NekoSora"
+  path 120 127 E7
+end
+wire
+  color 0
+  comment ""
+  path 7 44 S6
+end
+wire
+  color 0
+  comment ""
+  path 33 52 W4
+end
+wire
+  color 1
+  comment "Input"
+  path -8 58 W5
+end
+wire
+  color 0
+  comment "Is Compression"
+  path 7 50 W11
+end
+wire
+  color 0
+  comment "32 full"
+  path 20 24 E5
+end
+wire
+  color 0
+  comment ""
+  path 26 44 E7
+end
+wire
+  color 1
+  comment ""
+  path -33 52 NW2
+end
+wire
+  color 0
+  comment ""
+  path 17 23 E8
+end
+wire
+  color 0
+  comment "Original"
+  path 26 52 W51
+end
+wire
+  color 0
+  comment ""
+  path -16 25 S19
+end
+wire
+  color 0
+  comment ""
+  path 23 25 W1
+end
+wire
+  color 7
+  comment ""
+  path 30 25 S35
+end
+wire
+  color 0
+  comment ""
+  path 26 44 S7
+end
+wire
+  color 0
+  comment ""
+  path -16 44 E23
+end
+wire
+  color 0
+  comment ""
+  path 23 28 N3
+end
+wire
+  color 0
+  comment "RV64G 16C -> 32Full"
+  path 15 24 W29
+end
+wire
+  color 5
+  comment ""
+  path 41 52 NE2
+end
+wire
+  color 0
+  comment ""
+  path 18 25 W2
+end
+wire
+  color 1
+  comment ""
+  path -35 54 NE2
+end
+wire
+  color 1
+  comment "(32 or 16)"
+  path 19 58 W17
+end
+wire
+  color 0
+  comment ""
+  path 17 53 N30
+end
+wire
+  color 5
+  comment "Output"
+  path -8 59 W5
+end
+wire
+  color 0
+  comment ""
+  path -25 71 N19
+end
+wire
+  color 0
+  comment ""
+  path -20 49 W1
+end
+wire
+  color 0
+  comment ""
+  path 26 53 W9
+end
+wire
+  color 1
+  comment "Original inst"
+  path 1 58 W8
+end
+wire
+  color 7
+  comment ""
+  path 33 60 W3
+end
+wire
+  color 0
+  comment ""
+  path -24 26 W1
+end
+wire
+  color 0
+  comment ""
+  path -25 26 N4
+end

@@ -1,7 +1,7 @@
 tc-text 1
 save-version 16
 custom-id 9015441726478779144
-gate 3527
+gate 3779
 delay 265
 menu-visible true
 clock-speed 10000
@@ -43,10 +43,10 @@ end
 components
 component
   kind constant
-  pos -23 -7
+  pos -26 -7
   rotation 0
   permanent-id 1528550520248905910
-  label "step"
+  label "step !compression"
   custom-string "4"
   settings 4
   buffer-size 0
@@ -186,29 +186,13 @@ component
   init zeroes
 end
 component
-  kind decoder-2
-  pos -31 -4
-  rotation 0
-  permanent-id 9095554105561281685
+  kind static-indexer
+  pos -32 -3
+  rotation 1
+  permanent-id 3808426997725079870
   label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind not-bit
-  pos -31 0
-  rotation 2
-  permanent-id 972753505506085064
-  label ""
-  custom-string ""
-  settings
+  custom-string "0"
+  settings 0
   buffer-size 0
   ui-order 0
   word-size 1
@@ -281,6 +265,54 @@ component
   little-endian false
   init zeroes
 end
+component
+  kind cc-input
+  pos -28 -28
+  rotation 1
+  permanent-id 7918122621553437013
+  label "is compression"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -10
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind constant
+  pos -26 -4
+  rotation 0
+  permanent-id 7171737698050456462
+  label "step compression"
+  custom-string "2"
+  settings 2
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -21 -7
+  rotation 0
+  permanent-id 8638968373468527647
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
 wires
 wire
   color 8
@@ -305,11 +337,6 @@ end
 wire
   color 8
   comment ""
-  path -18 -7 W2
-end
-wire
-  color 8
-  comment ""
   path -13 -8 N4
 end
 wire
@@ -330,22 +357,7 @@ end
 wire
   color 6
   comment ""
-  path -29 -5 W1
-end
-wire
-  color 6
-  comment ""
-  path -29 0 N5
-end
-wire
-  color 6
-  comment ""
-  path -30 0 E1
-end
-wire
-  color 6
-  comment ""
-  path -35 0 E2
+  path -35 0 E3
 end
 wire
   color 6
@@ -436,4 +448,49 @@ wire
   color 8
   comment ""
   path -36 -14 N11
+end
+wire
+  color 0
+  comment ""
+  path -22 -7 W1
+end
+wire
+  color 0
+  comment ""
+  path -22 -4 N2
+end
+wire
+  color 0
+  comment ""
+  path -23 -4 E1
+end
+wire
+  color 0
+  comment ""
+  path -18 -7 W1
+end
+wire
+  color 0
+  comment ""
+  path -22 -8 N3
+end
+wire
+  color 0
+  comment ""
+  path -16 -11 W6
+end
+wire
+  color 0
+  comment ""
+  path -16 -25 S14
+end
+wire
+  color 0
+  comment ""
+  path -28 -25 E12
+end
+wire
+  color 6
+  comment ""
+  path -32 0 N1
 end

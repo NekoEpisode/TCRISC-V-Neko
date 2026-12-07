@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 1032683013677750389
-gate 16643527400
-delay 4533
+gate 16670266729
+delay 4548
 menu-visible true
 clock-speed 10000000000000
 description ""
@@ -237,102 +237,6 @@ component
   pos 57 -32
   rotation 0
   permanent-id 5693188261752411583
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -28
-  rotation 0
-  permanent-id 1599163417032085408
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -26
-  rotation 0
-  permanent-id 9083803784208978105
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -24
-  rotation 0
-  permanent-id 8499232078158305833
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -22
-  rotation 0
-  permanent-id 4575765811650311801
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -20
-  rotation 0
-  permanent-id 3149327302400502047
-  label ""
-  custom-string ""
-  settings
-  buffer-size 0
-  ui-order 0
-  word-size 1
-  immutable false
-  cost min-gate
-  little-endian false
-  init zeroes
-end
-component
-  kind on
-  pos 57 -18
-  rotation 0
-  permanent-id 4937139677066072314
   label ""
   custom-string ""
   settings
@@ -712,11 +616,6 @@ wire
   color 6
   comment ""
   path 59 -20 W1
-end
-wire
-  color 6
-  comment ""
-  path 59 -18 W1
 end
 wire
   color 8
@@ -1742,4 +1641,39 @@ wire
   color 9
   comment ""
   path -12 -9 W10
+end
+wire
+  color 6
+  comment ""
+  path 58 -28 N4
+end
+wire
+  color 6
+  comment ""
+  path 58 -26 N2
+end
+wire
+  color 6
+  comment ""
+  path 58 -24 N2
+end
+wire
+  color 6
+  comment ""
+  path 58 -22 N2
+end
+wire
+  color 6
+  comment ""
+  path 58 -20 N2
+end
+wire
+  color 6
+  comment ""
+  path 58 -18 N2
+end
+wire
+  color 6
+  comment ""
+  path 59 -18 W1
 end
