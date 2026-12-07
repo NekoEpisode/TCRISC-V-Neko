@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 441968131257956926
-gate 509359
-delay 4128
+gate 27248688
+delay 4143
 menu-visible true
 clock-speed 10000000000000
 description ""
@@ -773,6 +773,39 @@ component
   buffer-size 0
   ui-order 0
   word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind custom
+  pos -20 -61
+  rotation 0
+  permanent-id 3213355188470591540
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+  custom-id 2078862977365098211
+end
+component
+  kind or-bit
+  pos -24 -61
+  rotation 3
+  permanent-id 4745625041316387449
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
   immutable false
   cost min-gate
   little-endian false
@@ -1612,11 +1645,6 @@ end
 wire
   color 9
   comment ""
-  path -36 -48 N3
-end
-wire
-  color 9
-  comment ""
   path -39 -48 W1
 end
 wire
@@ -1977,12 +2005,7 @@ end
 wire
   color 6
   comment ""
-  path -25 -65 S28
-end
-wire
-  color 6
-  comment ""
-  path -41 -65 E16
+  path -41 -65 E17
 end
 wire
   color 6
@@ -2267,7 +2290,7 @@ end
 wire
   color 9
   comment ""
-  path -36 -82 S31
+  path -36 -82 S28
 end
 wire
   color 6
@@ -2347,12 +2370,12 @@ end
 wire
   color 8
   comment ""
-  path -12 -80 W22
+  path -12 -80 W20
 end
 wire
   color 8
   comment ""
-  path -34 -83 S3
+  path -34 -83 S9
 end
 wire
   color 8
@@ -2378,11 +2401,6 @@ wire
   color 8
   comment ""
   path -33 -64 E22
-end
-wire
-  color 8
-  comment ""
-  path -33 -81 S17
 end
 wire
   color 8
@@ -2628,4 +2646,149 @@ wire
   color 6
   comment ""
   path -22 -72 N1
+end
+wire
+  color 9
+  comment ""
+  path -36 -54 S3
+end
+wire
+  color 9
+  comment ""
+  path -23 -54 W13
+end
+wire
+  color 6
+  comment ""
+  path -25 -60 S23
+end
+wire
+  color 6
+  comment ""
+  path -24 -65 S2
+end
+wire
+  color 6
+  comment ""
+  path -23 -60 E14
+end
+wire
+  color 6
+  comment ""
+  path -15 -53 E6
+end
+wire
+  color 6
+  comment ""
+  path -9 -60 S7
+end
+wire
+  color 0
+  comment ""
+  path -14 -54 W1
+end
+wire
+  color 0
+  comment ""
+  path -14 -66 S12
+end
+wire
+  color 0
+  comment ""
+  path -32 -66 E18
+end
+wire
+  color 0
+  comment ""
+  path -32 -49 N17
+end
+wire
+  color 0
+  comment ""
+  path -36 -49 E4
+end
+wire
+  color 0
+  comment ""
+  path -36 -48 N1
+end
+wire
+  color 0
+  comment ""
+  path -15 -65 S6
+end
+wire
+  color 0
+  comment ""
+  path 71 -74 W12
+end
+wire
+  color 0
+  comment ""
+  path 71 -71 N3
+end
+wire
+  color 0
+  comment "Is Compression"
+  path 59 -65 W74
+end
+wire
+  color 0
+  comment ""
+  path 59 -74 S9
+end
+wire
+  color 0
+  comment ""
+  path 61 -65 W2
+end
+wire
+  color 8
+  comment ""
+  path -32 -74 N6
+end
+wire
+  color 8
+  comment ""
+  path -33 -73 S9
+end
+wire
+  color 8
+  comment ""
+  path -34 -74 E2
+end
+wire
+  color 8
+  comment ""
+  path -35 -73 E2
+end
+wire
+  color 8
+  comment ""
+  path -35 -81 S8
+end
+wire
+  color 8
+  comment ""
+  path -33 -81 W2
+end
+wire
+  color 0
+  comment ""
+  path -40 -59 E25
+end
+wire
+  color 0
+  comment ""
+  path -15 -59 S4
+end
+wire
+  color 0
+  comment ""
+  path -40 -80 S21
+end
+wire
+  color 0
+  comment ""
+  path -33 -80 W7
 end

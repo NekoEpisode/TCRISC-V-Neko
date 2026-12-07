@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 802281022017315604
-gate 2086
-delay 28
+gate 2359
+delay 32
 menu-visible true
 clock-speed 10000
 description ""
@@ -1401,6 +1401,54 @@ component
   little-endian false
   init zeroes
 end
+component
+  kind cc-input
+  pos -59 106
+  rotation 0
+  permanent-id 3165045192279116973
+  label "Is Compression"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -44
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -49 89
+  rotation 0
+  permanent-id 2338718679650362260
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -54 90
+  rotation 0
+  permanent-id 483142122397424439
+  label ""
+  custom-string "0"
+  settings 0
+  buffer-size 0
+  ui-order 0
+  word-size 16
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
 wires
 wire
   color 9
@@ -2450,7 +2498,7 @@ end
 wire
   color 9
   comment ""
-  path -8 89 W48
+  path -8 89 W39
 end
 wire
   color 9
@@ -2661,4 +2709,39 @@ wire
   color 6
   comment ""
   path -46 -55 W7
+end
+wire
+  color 9
+  comment ""
+  path -56 89 E6
+end
+wire
+  color 0
+  comment ""
+  path -56 90 N1
+end
+wire
+  color 0
+  comment ""
+  path -50 90 W2
+end
+wire
+  color 0
+  comment ""
+  path -50 87 S1
+end
+wire
+  color 0
+  comment ""
+  path -45 87 W5
+end
+wire
+  color 0
+  comment ""
+  path -45 106 N19
+end
+wire
+  color 0
+  comment ""
+  path -56 106 E11
 end
