@@ -2,7 +2,7 @@ tc-text 1
 save-version 16
 custom-id 9015441726478779144
 gate 3527
-delay 266
+delay 265
 menu-visible true
 clock-speed 10000
 description ""
@@ -266,15 +266,15 @@ component
   init zeroes
 end
 component
-  kind constant
-  pos -38 -14
-  rotation 0
-  permanent-id 7050226115082402488
+  kind cc-input
+  pos -36 -28
+  rotation 1
+  permanent-id 6246219888917002284
   label "rst addr"
-  custom-string "0x80000000"
-  settings 2147483648
+  custom-string ""
+  settings 2
   buffer-size 0
-  ui-order 0
+  ui-order -8
   word-size 64
   immutable false
   cost min-gate
@@ -395,7 +395,7 @@ end
 wire
   color 8
   comment ""
-  path -29 -14 W6
+  path -29 -14 W7
 end
 wire
   color 8
@@ -431,4 +431,9 @@ wire
   color 6
   comment ""
   path -29 -17 N1
+end
+wire
+  color 8
+  comment ""
+  path -36 -14 N11
 end

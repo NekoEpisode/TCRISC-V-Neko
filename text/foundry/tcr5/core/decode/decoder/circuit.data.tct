@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 4196901223029939591
-gate 210091
-delay 31
+gate 210135
+delay 33
 menu-visible true
 clock-speed 10000
 description ""

@@ -1,0 +1,5 @@
+assets/** -text
+text/** text eol=lf
+tcsc.json text eol=lf
+README.md text eol=lf
+.gitattributes text eol=lf

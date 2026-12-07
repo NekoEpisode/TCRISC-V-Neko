@@ -1,0 +1,309 @@
+tc-text 1
+save-version 16
+custom-id 2139456345469288963
+gate 1627
+delay 275
+menu-visible true
+clock-speed 10000
+description ""
+components
+component
+  kind cc-input
+  pos -20 12
+  rotation 0
+  permanent-id 694483736843601118
+  label "inst addr"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -2
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-output
+  pos 4 8
+  rotation 0
+  permanent-id 3501327588768502999
+  label ""
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -2
+  word-size 8
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind less-u
+  pos -9 13
+  rotation 0
+  permanent-id 5566050576508019272
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos -9 8
+  rotation 0
+  permanent-id 7744773269555451205
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-input
+  pos -20 4
+  rotation 0
+  permanent-id 6898781240250486803
+  label "map addr"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -4
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-word
+  pos -13 9
+  rotation 0
+  permanent-id 2863700684311497391
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind on
+  pos -11 6
+  rotation 0
+  permanent-id 3699575568262638980
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-bit
+  pos -5 13
+  rotation 0
+  permanent-id 662583052102514035
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -3 8
+  rotation 0
+  permanent-id 3992491967092955205
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+wires
+wire
+  color 0
+  comment ""
+  path -17 12 E2
+end
+wire
+  color 0
+  comment ""
+  path -16 4 W1
+end
+wire
+  color 0
+  comment ""
+  path -16 14 N5
+end
+wire
+  color 0
+  comment ""
+  path -10 14 W6
+end
+wire
+  color 0
+  comment ""
+  path -10 9 W1
+end
+wire
+  color 0
+  comment ""
+  path -9 6 W1
+end
+wire
+  color 0
+  comment ""
+  path -16 9 E2
+end
+wire
+  color 0
+  comment ""
+  path -16 9 N5
+end
+wire
+  color 0
+  comment ""
+  path -15 7 S5
+end
+wire
+  color 0
+  comment ""
+  path -15 12 E4
+end
+wire
+  color 0
+  comment ""
+  path -10 7 W5
+end
+wire
+  color 0
+  comment ""
+  path -6 13 W1
+end
+wire
+  color 0
+  comment ""
+  path -3 13 E3
+end
+wire
+  color 0
+  comment ""
+  path -11 11 S1
+end
+wire
+  color 0
+  comment ""
+  path -11 12 E1
+end
+wire
+  color 0
+  comment ""
+  path -6 11 W5
+end
+wire
+  color 0
+  comment ""
+  path 0 6 S7
+end
+wire
+  color 0
+  comment ""
+  path -4 7 N1
+end
+wire
+  color 0
+  comment ""
+  path -4 6 E4
+end
+wire
+  color 0
+  comment ""
+  path -7 9 N1
+end
+wire
+  color 0
+  comment ""
+  path -4 9 W3
+end
+wire
+  color 0
+  comment ""
+  path -6 8 S3
+end
+wire
+  color 0
+  comment ""
+  path -4 8 W2
+end
+wire
+  color 0
+  comment ""
+  path 1 8 W2
+end
+wire
+  color 1
+  comment "if >= 0x80000000"
+  path -20 17 E10
+end
+wire
+  color 1
+  comment "output = original"
+  path 2 17 W11
+end
+wire
+  color 8
+  comment "sub"
+  path 5 17 W2
+end
+wire
+  color 1
+  comment "0x80000000"
+  path 15 17 W9
+end
+wire
+  color 1
+  comment "map addr example"
+  path -10 16 W10
+end
+wire
+  color 1
+  comment "otherwise"
+  path -10 18 W10
+end
+wire
+  color 1
+  comment "output = original"
+  path 2 18 W11
+end
