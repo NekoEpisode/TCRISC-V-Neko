@@ -1,8 +1,8 @@
 tc-text 1
 save-version 16
 custom-id 441968131257956926
-gate 509689
-delay 3610
+gate 509359
+delay 4128
 menu-visible true
 clock-speed 10000000000000
 description ""
@@ -556,7 +556,7 @@ component
   kind delay-line-bit
   pos -25 -73
   rotation 0
-  permanent-id 270751539732888264
+  permanent-id 3055365105183067966
   label ""
   custom-string ""
   settings
@@ -570,7 +570,7 @@ component
 end
 component
   kind on
-  pos -30 -73
+  pos -31 -73
   rotation 0
   permanent-id 1707074344752672070
   label ""
@@ -739,6 +739,39 @@ component
   settings 2
   buffer-size 0
   ui-order -22
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind custom
+  pos 103 -72
+  rotation 0
+  permanent-id 8686986380040450994
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+  custom-id 2139456345469288963
+end
+component
+  kind constant
+  pos 85 -75
+  rotation 0
+  permanent-id 6891287339507314596
+  label "map addr"
+  custom-string "0x8000_0000"
+  settings 2147483648
+  buffer-size 0
+  ui-order 0
   word-size 64
   immutable false
   cost min-gate
@@ -1169,11 +1202,6 @@ end
 wire
   color 8
   comment ""
-  path 104 -70 W9
-end
-wire
-  color 8
-  comment ""
   path 97 -67 W2
 end
 wire
@@ -1582,11 +1610,6 @@ wire
   path 104 -44 W1
 end
 wire
-  color 6
-  comment ""
-  path -28 -73 W1
-end
-wire
   color 9
   comment ""
   path -36 -48 N3
@@ -1610,11 +1633,6 @@ wire
   color 9
   comment ""
   path -39 -51 W1
-end
-wire
-  color 6
-  comment ""
-  path -22 -75 S2
 end
 wire
   color 6
@@ -1679,12 +1697,12 @@ end
 wire
   color 8
   comment ""
-  path 74 -71 S1
+  path 74 -70 N2
 end
 wire
   color 8
   comment ""
-  path 13 -71 E61
+  path 13 -71 E56
 end
 wire
   color 8
@@ -2384,11 +2402,6 @@ end
 wire
   color 6
   comment ""
-  path -22 -72 N1
-end
-wire
-  color 6
-  comment ""
   path 64 -72 W83
 end
 wire
@@ -2555,4 +2568,64 @@ wire
   color 9
   comment ""
   path 14 -75 S2
+end
+wire
+  color 0
+  comment ""
+  path -28 -73 W2
+end
+wire
+  color 6
+  comment ""
+  path -22 -75 S2
+end
+wire
+  color 8
+  comment ""
+  path 101 -70 W6
+end
+wire
+  color 0
+  comment ""
+  path 104 -70 N1
+end
+wire
+  color 8
+  comment ""
+  path 69 -72 E5
+end
+wire
+  color 8
+  comment ""
+  path 69 -71 N1
+end
+wire
+  color 0
+  comment ""
+  path 101 -75 W13
+end
+wire
+  color 0
+  comment ""
+  path 101 -71 N4
+end
+wire
+  color 0
+  comment ""
+  path 88 -77 S2
+end
+wire
+  color 0
+  comment ""
+  path 70 -77 E18
+end
+wire
+  color 0
+  comment ""
+  path 70 -71 N6
+end
+wire
+  color 6
+  comment ""
+  path -22 -72 N1
 end
