@@ -1,0 +1,2118 @@
+tc-text 1
+save-version 16
+custom-id 3342996842519722075
+gate 194923
+delay 3292
+menu-visible true
+clock-speed 10000000000000
+description ""
+design
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000444444000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+  00000000000000000000000000000000
+end
+components
+component
+  kind or-bit
+  pos -17 10
+  rotation 2
+  permanent-id 3983836218412496566
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos -8 21
+  rotation 0
+  permanent-id 7409086075004663494
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -38 29
+  rotation 0
+  permanent-id 7905162396885459004
+  label ""
+  custom-string "63"
+  settings 63
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-word
+  pos 20 48
+  rotation 0
+  permanent-id 2351333801730312528
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind and-bit
+  pos -21 30
+  rotation 0
+  permanent-id 4131193667167001180
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind switch-word
+  pos 33 55
+  rotation 0
+  permanent-id 8361355174934434714
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-input
+  pos -43 24
+  rotation 0
+  permanent-id 4170261852415912623
+  label "ctrl"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -2
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-output
+  pos 54 30
+  rotation 0
+  permanent-id 3592093322379918734
+  label "value"
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -2
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -24 34
+  rotation 0
+  permanent-id 3327802606109799570
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-input
+  pos -43 39
+  rotation 0
+  permanent-id 6349755083618662070
+  label "op2"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -4
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -34 14
+  rotation 0
+  permanent-id 3414089050946412245
+  label ""
+  custom-string "3"
+  settings 3
+  buffer-size 0
+  ui-order 0
+  word-size 2
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 8 31
+  rotation 0
+  permanent-id 6885373226669951221
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mod
+  pos -4 55
+  rotation 0
+  permanent-id 2968044298264682170
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 16 39
+  rotation 0
+  permanent-id 4746773999478005744
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind switch-word
+  pos 33 31
+  rotation 0
+  permanent-id 9017511937354952630
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 1 34
+  rotation 0
+  permanent-id 2075623264856041165
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind switch-bit
+  pos -1 27
+  rotation 0
+  permanent-id 5764794942088648765
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mul
+  pos -4 33
+  rotation 0
+  permanent-id 904923465831077471
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -30 37
+  rotation 0
+  permanent-id 6016542602506298989
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 2
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -38 36
+  rotation 0
+  permanent-id 7280435952252455565
+  label ""
+  custom-string "63"
+  settings 63
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind and-bit
+  pos 17 27
+  rotation 0
+  permanent-id 2465005973786916324
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind switch-bit
+  pos -1 25
+  rotation 0
+  permanent-id 2350789428860868708
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind and-bit
+  pos -21 37
+  rotation 0
+  permanent-id 2017665990103129236
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 9 40
+  rotation 0
+  permanent-id 3798445270316043245
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -38 31
+  rotation 0
+  permanent-id 1378222433850975516
+  label ""
+  custom-string "31"
+  settings 31
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-word
+  pos 20 51
+  rotation 0
+  permanent-id 1527690086992977577
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 22 34
+  rotation 0
+  permanent-id 1369730536452309293
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind neg
+  pos 40 31
+  rotation 0
+  permanent-id 7367370510431199969
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-2
+  pos -11 33
+  rotation 0
+  permanent-id 8865644884568988030
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos 13 36
+  rotation 0
+  permanent-id 7720577601436734809
+  label ""
+  custom-string "-32"
+  settings 18446744073709551584
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-input
+  pos -43 32
+  rotation 0
+  permanent-id 4833448832355451954
+  label "op1"
+  custom-string ""
+  settings 2
+  buffer-size 0
+  ui-order -6
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos 37 18
+  rotation 0
+  permanent-id 8799281954335869559
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind cc-output
+  pos 54 18
+  rotation 0
+  permanent-id 3787466759062704992
+  label "select"
+  custom-string ""
+  settings 0
+  buffer-size 0
+  ui-order -4
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -38 16
+  rotation 0
+  permanent-id 9035362438571014408
+  label ""
+  custom-string "0"
+  settings 0
+  buffer-size 0
+  ui-order 0
+  word-size 5
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-2
+  pos -11 40
+  rotation 0
+  permanent-id 6000110272233154382
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 22 31
+  rotation 0
+  permanent-id 7631218943995858356
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind neg
+  pos -39 34
+  rotation 0
+  permanent-id 5148471740843553835
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -31 35
+  rotation 0
+  permanent-id 336050574026319970
+  label ""
+  custom-string "0"
+  settings 0
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 4 44
+  rotation 0
+  permanent-id 1842846005416826414
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -18 33
+  rotation 0
+  permanent-id 7229604331837131752
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind on
+  pos 15 47
+  rotation 0
+  permanent-id 1235418560137197430
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -38 38
+  rotation 0
+  permanent-id 4069460602949544125
+  label ""
+  custom-string "31"
+  settings 31
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -24 41
+  rotation 0
+  permanent-id 1966390246475103321
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind switch-word
+  pos 33 44
+  rotation 0
+  permanent-id 2766381338210377671
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mul
+  pos -4 36
+  rotation 0
+  permanent-id 6429034037554795088
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 26 31
+  rotation 0
+  permanent-id 6755087454520740841
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind constant
+  pos 0 51
+  rotation 0
+  permanent-id 2264702356977225723
+  label "/0"
+  custom-string "0xFFFFFFFFFFFFFFFF"
+  settings 18446744073709551615
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-2
+  pos 6 34
+  rotation 0
+  permanent-id 8043234800312005297
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mul
+  pos -4 39
+  rotation 0
+  permanent-id 4932816964713948442
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind div
+  pos -4 44
+  rotation 0
+  permanent-id 4460284399918507352
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind equal
+  pos -15 48
+  rotation 0
+  permanent-id 2428654813774304147
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos 43 18
+  rotation 0
+  permanent-id 7087576211451825201
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind and-3-bit
+  pos 43 25
+  rotation 0
+  permanent-id 2060657199548516436
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind concatenator-2
+  pos 15 31
+  rotation 0
+  permanent-id 7861018034822193431
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind neg
+  pos -39 41
+  rotation 0
+  permanent-id 4055500905918579992
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -31 42
+  rotation 0
+  permanent-id 7851004082802398626
+  label ""
+  custom-string "0"
+  settings 0
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mul
+  pos -4 30
+  rotation 0
+  permanent-id 3620730609725257245
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-bit
+  pos -24 14
+  rotation 0
+  permanent-id 689072037171519673
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind splitter-word-2
+  pos 1 30
+  rotation 0
+  permanent-id 8827821642135518970
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 32
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind decoder-3
+  pos -18 18
+  rotation 0
+  permanent-id 7412137228927085741
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos -18 25
+  rotation 0
+  permanent-id 365025163562077868
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos 46 30
+  rotation 0
+  permanent-id 5378124240492695961
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -18 40
+  rotation 0
+  permanent-id 2950731859647084531
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 25 48
+  rotation 0
+  permanent-id 7401781459496330859
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind add
+  pos 25 52
+  rotation 0
+  permanent-id 3392576744978314073
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 64
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind xor-bit
+  pos -11 27
+  rotation 0
+  permanent-id 5000513099909056587
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind mux-word
+  pos -30 30
+  rotation 0
+  permanent-id 6531706747128536404
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 2
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind decoder-2
+  pos -31 12
+  rotation 0
+  permanent-id 7446529524915835983
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos -4 20
+  rotation 0
+  permanent-id 8464411984831866989
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind not-bit
+  pos -3 22
+  rotation 2
+  permanent-id 5420559634474952658
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos -10 10
+  rotation 0
+  permanent-id 7822647909465185167
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-3-bit
+  pos -9 17
+  rotation 0
+  permanent-id 5565796622324861292
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind or-bit
+  pos -2 16
+  rotation 0
+  permanent-id 6573824107501577396
+  label ""
+  custom-string ""
+  settings
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+component
+  kind static-indexer
+  pos -36 26
+  rotation 0
+  permanent-id 6498297657563489349
+  label ""
+  custom-string "5"
+  settings 5
+  buffer-size 0
+  ui-order 0
+  word-size 1
+  immutable false
+  cost min-gate
+  little-endian false
+  init zeroes
+end
+wires
+wire
+  color 6
+  comment ""
+  path 15 25 W14
+end
+wire
+  color 6
+  comment ""
+  path 30 18 E6 N1
+end
+wire
+  color 9
+  comment ""
+  path -25 34 W12
+end
+wire
+  color 9
+  comment ""
+  path -12 40 W4
+end
+wire
+  color 9
+  comment ""
+  path 25 50 E1
+end
+wire
+  color 6
+  comment ""
+  path -34 33 S3
+end
+wire
+  color 9
+  comment ""
+  path 2 29 N2 E12 S3
+end
+wire
+  color 9
+  comment ""
+  path -10 39 E1 N2
+end
+wire
+  color 9
+  comment ""
+  path -9 45 S11 E4
+end
+wire
+  color 9
+  comment ""
+  path 21 31 W2
+end
+wire
+  color 6
+  comment ""
+  path 15 25 E17 S1 E10
+end
+wire
+  color 6
+  comment ""
+  path -36 36 S1 E5
+end
+wire
+  color 9
+  comment ""
+  path 9 38 N5
+end
+wire
+  color 9
+  comment ""
+  path -37 41 S1 E4
+end
+wire
+  color 9
+  comment ""
+  path -40 31 S1
+end
+wire
+  color 9
+  comment ""
+  path 7 30 W5
+end
+wire
+  color 6
+  comment ""
+  path -27 25 S11
+end
+wire
+  color 6
+  comment ""
+  path 33 32 W2 N16
+end
+wire
+  color 9
+  comment ""
+  path -25 41 W12
+end
+wire
+  color 9
+  comment ""
+  path -10 35 S3 E5
+end
+wire
+  color 9
+  comment ""
+  path -16 45 E7
+end
+wire
+  color 9
+  comment ""
+  path -37 34 S1 E4
+end
+wire
+  color 9
+  comment ""
+  path 7 32 S1
+end
+wire
+  color 9
+  comment ""
+  path -19 33 W3 N1 W18
+end
+wire
+  color 9
+  comment ""
+  path 3 34 E2
+end
+wire
+  color 9
+  comment ""
+  path 7 34 S7 E1
+end
+wire
+  color 6
+  comment ""
+  path 19 27 E1 S3
+end
+wire
+  color 6
+  comment ""
+  path -2 27 W7
+end
+wire
+  color 6
+  comment ""
+  path 15 25 S3 E1
+end
+wire
+  color 9
+  comment ""
+  path -7 43 E2
+end
+wire
+  color 6
+  comment ""
+  path -27 25 W1
+end
+wire
+  color 9
+  comment ""
+  path -40 29 S2
+end
+wire
+  color 6
+  comment ""
+  path 39 19 S6 E3
+end
+wire
+  color 9
+  comment ""
+  path -10 33 S2
+end
+wire
+  color 6
+  comment ""
+  path -16 25 N1 E32
+end
+wire
+  color 9
+  comment ""
+  path -40 41 N2
+end
+wire
+  color 9
+  comment ""
+  path 35 44 S11
+end
+wire
+  color 6
+  comment ""
+  path -34 26 E3 S3
+end
+wire
+  color 6
+  comment ""
+  path 25 30 N7 W46
+end
+wire
+  color 9
+  comment ""
+  path -9 45 E4
+end
+wire
+  color 9
+  comment ""
+  path -10 35 E5
+end
+wire
+  color 9
+  comment ""
+  path 27 48 N11 W10 N5 E4
+end
+wire
+  color 9
+  comment ""
+  path 24 34 E1 N2
+end
+wire
+  color 9
+  comment ""
+  path 45 31 W3
+end
+wire
+  color 6
+  comment ""
+  path 45 25 S4
+end
+wire
+  color 9
+  comment ""
+  path 0 30 W2
+end
+wire
+  color 6
+  comment ""
+  path 29 19 E7
+end
+wire
+  color 9
+  comment ""
+  path 22 51 S2 E2
+end
+wire
+  color 9
+  comment ""
+  path 27 52 E1 N16 W7 N1
+end
+wire
+  color 6
+  comment ""
+  path 51 18 W6
+end
+wire
+  color 6
+  comment ""
+  path -27 24 E5
+end
+wire
+  color 9
+  comment ""
+  path -9 37 N6 E4
+end
+wire
+  color 9
+  comment ""
+  path 24 47 W8
+end
+wire
+  color 6
+  comment ""
+  path 21 30 W1
+end
+wire
+  color 6
+  comment ""
+  path 1 25 S2
+end
+wire
+  color 6
+  comment ""
+  path -27 25 E8 S1
+end
+wire
+  color 9
+  comment ""
+  path -25 35 W4
+end
+wire
+  color 6
+  comment ""
+  path -13 48 E13 N5 E3
+end
+wire
+  color 6
+  comment ""
+  path -36 31 E5
+end
+wire
+  color 9
+  comment ""
+  path 14 31 W4
+end
+wire
+  color 6
+  comment ""
+  path -28 30 N3 E12 N1 E4
+end
+wire
+  color 9
+  comment ""
+  path 39 31 W4
+end
+wire
+  color 6
+  comment ""
+  path 35 31 N3 E8 S2 E2
+end
+wire
+  color 9
+  comment ""
+  path -16 40 S5
+end
+wire
+  color 9
+  comment ""
+  path -19 34 W3
+end
+wire
+  color 9
+  comment ""
+  path 0 33 W2
+end
+wire
+  color 6
+  comment ""
+  path -28 37 E6 S1
+end
+wire
+  color 9
+  comment ""
+  path -25 42 W4
+end
+wire
+  color 9
+  comment ""
+  path -8 40 N6 E3
+end
+wire
+  color 9
+  comment ""
+  path 11 40 E4
+end
+wire
+  color 9
+  comment ""
+  path -19 41 W3
+end
+wire
+  color 9
+  comment ""
+  path 51 30 W3
+end
+wire
+  color 6
+  comment ""
+  path 39 18 S1
+end
+wire
+  color 9
+  comment ""
+  path -10 32 N3 E5
+end
+wire
+  color 9
+  comment ""
+  path 8 39 W10
+end
+wire
+  color 9
+  comment ""
+  path -40 39 N1
+end
+wire
+  color 6
+  comment ""
+  path -34 26 S7
+end
+wire
+  color 6
+  comment ""
+  path -36 29 S1 E5
+end
+wire
+  color 6
+  comment ""
+  path 20 30 S3 E1
+end
+wire
+  color 9
+  comment ""
+  path -2 36 E2 N1
+end
+wire
+  color 9
+  comment ""
+  path -10 40 E2
+end
+wire
+  color 9
+  comment ""
+  path 32 44 W26
+end
+wire
+  color 9
+  comment ""
+  path 35 31 S13
+end
+wire
+  color 9
+  comment ""
+  path -5 32 W5
+end
+wire
+  color 9
+  comment ""
+  path -14 33 W2
+end
+wire
+  color 9
+  comment ""
+  path 11 36 W9
+end
+wire
+  color 9
+  comment ""
+  path 18 39 S12 E1
+end
+wire
+  color 6
+  comment ""
+  path -36 38 E5
+end
+wire
+  color 9
+  comment ""
+  path 32 31 W4
+end
+wire
+  color 9
+  comment ""
+  path -40 39 E18 S1 E3
+end
+wire
+  color 6
+  comment ""
+  path -28 30 E6 S1
+end
+wire
+  color 6
+  comment ""
+  path 29 19 S37 E4
+end
+wire
+  color 9
+  comment ""
+  path -40 34 N2
+end
+wire
+  color 6
+  comment ""
+  path -18 14 W4
+end
+wire
+  color 9
+  comment ""
+  path 3 44 W5
+end
+wire
+  color 9
+  comment ""
+  path 22 48 S1 E2
+end
+wire
+  color 7
+  comment ""
+  path -36 16 E17
+end
+wire
+  color 6
+  comment ""
+  path -19 39 N2
+end
+wire
+  color 9
+  comment ""
+  path -14 33 S10 E7
+end
+wire
+  color 6
+  comment ""
+  path 16 26 N2
+end
+wire
+  color 9
+  comment ""
+  path -16 47 N2
+end
+wire
+  color 9
+  comment ""
+  path 32 55 W34
+end
+wire
+  color 9
+  comment ""
+  path -12 33 W2
+end
+wire
+  color 9
+  comment ""
+  path -5 37 W4
+end
+wire
+  color 9
+  comment ""
+  path -7 43 S11 E2
+end
+wire
+  color 9
+  comment ""
+  path 25 31 W1
+end
+wire
+  color 6
+  comment ""
+  path -28 37 N6 E5 N3 E11
+end
+wire
+  color 6
+  comment ""
+  path 30 18 S27 E3
+end
+wire
+  color 6
+  comment ""
+  path 16 24 E26
+end
+wire
+  color 6
+  comment ""
+  path -25 33 W9
+end
+wire
+  color 6
+  comment ""
+  path -12 26 N1 E10
+end
+wire
+  color 9
+  comment ""
+  path 16 31 E3
+end
+wire
+  color 6
+  comment ""
+  path -34 36 S4 E9
+end
+wire
+  color 9
+  comment ""
+  path -5 40 W3
+end
+wire
+  color 9
+  comment ""
+  path 3 45 S6
+end
+wire
+  color 9
+  comment ""
+  path 15 38 N2
+end
+wire
+  color 9
+  comment ""
+  path 35 31 N3 E8 S2 E2
+end
+wire
+  color 9
+  comment ""
+  path 19 31 S17
+end
+wire
+  color 9
+  comment ""
+  path 18 39 N5 E3
+end
+wire
+  color 9
+  comment ""
+  path -40 38 N2
+end
+wire
+  color 6
+  comment ""
+  path 39 19 E3
+end
+wire
+  color 6
+  comment ""
+  path -19 32 N2
+end
+wire
+  color 6
+  comment ""
+  path -34 36 E3
+end
+wire
+  color 7
+  comment ""
+  path -40 16 S8
+end
+wire
+  color 7
+  comment ""
+  path -36 14 S2
+end
+wire
+  color 7
+  comment ""
+  path -32 11 S3
+end
+wire
+  color 6
+  comment ""
+  path -25 12 W5
+end
+wire
+  color 6
+  comment ""
+  path -25 14 N2
+end
+wire
+  color 6
+  comment ""
+  path -16 13 E11
+end
+wire
+  color 6
+  comment ""
+  path -1 28 W4
+end
+wire
+  color 6
+  comment ""
+  path 2 26 W3
+end
+wire
+  color 6
+  comment ""
+  path -27 36 E5
+end
+wire
+  color 6
+  comment ""
+  path 38 16 E4 S1
+end
+wire
+  color 6
+  comment ""
+  path -17 15 E14
+end
+wire
+  color 6
+  comment ""
+  path -15 16 E5
+end
+wire
+  color 6
+  comment ""
+  path -16 17 E6
+end
+wire
+  color 6
+  comment ""
+  path -17 18 E7
+end
+wire
+  color 6
+  comment ""
+  path -17 20 E6
+end
+wire
+  color 6
+  comment ""
+  path -17 21 E8
+end
+wire
+  color 6
+  comment ""
+  path -16 13 S4
+end
+wire
+  color 6
+  comment ""
+  path -16 17 W1
+end
+wire
+  color 6
+  comment ""
+  path -17 19 E5
+end
+wire
+  color 6
+  comment ""
+  path -17 22 E8
+end
+wire
+  color 6
+  comment ""
+  path -9 20 S1
+end
+wire
+  color 6
+  comment ""
+  path -5 21 W1
+end
+wire
+  color 6
+  comment ""
+  path -5 19 N6
+end
+wire
+  color 6
+  comment ""
+  path 2 20 W4
+end
+wire
+  color 6
+  comment ""
+  path 2 26 N6
+end
+wire
+  color 6
+  comment ""
+  path -2 22 N2
+end
+wire
+  color 6
+  comment ""
+  path -5 28 N6
+end
+wire
+  color 6
+  comment ""
+  path -6 18 S3
+end
+wire
+  color 6
+  comment ""
+  path 25 18 W31
+end
+wire
+  color 6
+  comment ""
+  path 25 19 N1
+end
+wire
+  color 6
+  comment ""
+  path 29 19 W4
+end
+wire
+  color 6
+  comment ""
+  path -12 9 S10
+end
+wire
+  color 6
+  comment ""
+  path -11 9 W1
+end
+wire
+  color 6
+  comment ""
+  path -11 11 S9
+end
+wire
+  color 6
+  comment ""
+  path 30 10 W38
+end
+wire
+  color 6
+  comment ""
+  path 30 18 N8
+end
+wire
+  color 6
+  comment ""
+  path 31 16 E7
+end
+wire
+  color 6
+  comment ""
+  path -3 17 W4
+end
+wire
+  color 6
+  comment ""
+  path 31 16 W31
+end
+wire
+  color 6
+  comment ""
+  path -7 12 S5
+end
+wire
+  color 6
+  comment ""
+  path -21 12 E14
+end
+wire
+  color 6
+  comment ""
+  path -21 12 S11
+end
+wire
+  color 6
+  comment ""
+  path -15 9 S7
+end
+wire
+  color 6
+  comment ""
+  path -15 16 W2
+end
+wire
+  color 6
+  comment ""
+  path -16 11 S2
+end
+wire
+  color 6
+  comment ""
+  path -16 9 E1
+end
+wire
+  color 6
+  comment ""
+  path -27 10 E8
+end
+wire
+  color 6
+  comment ""
+  path -27 10 S14
+end
+wire
+  color 6
+  comment ""
+  path -15 8 S1
+end
+wire
+  color 6
+  comment ""
+  path -28 8 E13
+end
+wire
+  color 6
+  comment ""
+  path -28 8 S17
+end
+wire
+  color 7
+  comment ""
+  path -40 26 N2
+end
+wire
+  color 7
+  comment ""
+  path -38 26 W2
+end
+wire
+  color 6
+  comment ""
+  path -22 24 E3
+end
+wire
+  color 6
+  comment ""
+  path -22 29 N5
+end
